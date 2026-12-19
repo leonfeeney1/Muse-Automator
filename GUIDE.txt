@@ -1,0 +1,66 @@
+MUSE AUTOMATOR - QUICK GUIDE
+============================
+
+WHAT IT IS
+Muse Automator lets your Muse work on this laptop: files, commands,
+screenshots, window control, mail and more. You watch and control it
+from a dashboard in your browser.
+
+INSTALL
+1. Extract the zip.
+2. Double-click Install-MuseAutomator.bat.
+3. Type the installer password (typing is hidden). Ask the person who
+   gave you this installer if you do not have it.
+4. The installer does the rest: Python and Tailscale are installed
+   automatically if missing, a security token is created, and your
+   remote link is set up. A Tailscale sign-in window may open - sign
+   in there, then come back to the installer.
+5. At the end, your link and token are copied to your clipboard and
+   your Muse is opened. Paste them into your Muse chat. Done -
+   your Muse can now reach this laptop.
+
+EVERYDAY USE
+- Dashboard: double-click "Muse Automator Dashboard" on your Desktop,
+  or open http://127.0.0.1:8432/ in your browser.
+- Tray icon (bottom-right, near the clock): right-click for dashboard,
+  restart, and other controls.
+- Everything starts automatically and hidden when you log in.
+  No console windows appear while it runs.
+- To stop it completely, use the tray icon's Exit option, or run
+  Uninstall-MuseAutomator.bat to remove it.
+
+DASHBOARD PAGES
+Overview    - status, uptime, connection details, activity
+System      - CPU/memory/disk, processes
+Files       - browse, view, upload, download, search, rename, delete
+Terminal    - run a command, see output
+Mail        - messages between you and Muse
+Windows     - open windows, screenshot, clipboard, notifications
+Jobs        - background jobs and macros
+Settings    - bridge controls and app information
+Tip: press Ctrl+K in the dashboard to jump anywhere.
+
+PERMISSIONS
+The bridge enforces permission switches (shell, files, screenshots,
+UI control, clipboard, mail, system actions, automation). If a switch
+is off, Muse gets a clear "blocked by permissions" reply for that
+capability. Your Muse can read the current switches for you.
+
+TROUBLESHOOTING
+- Muse can't connect: is the tray icon there? Is Tailscale signed in?
+  Re-run the installer - it keeps your token and fixes the link.
+- Dashboard won't open: wait a few seconds after login, or re-run
+  the installer.
+- Action blocked: a permission switch may be off - ask your Muse
+  to check, or re-run the installer to reset.
+- Reinstall/update: just run the installer again. Your token, mailbox
+  and settings are kept, so Muse stays connected.
+
+UNINSTALL
+Run Uninstall-MuseAutomator.bat.
+
+FILES (in %LOCALAPPDATA%\MuseAutomator)
+bridge_token.txt  - your security token (keep it private)
+funnel-link.txt   - your remote link
+mailbox.jsonl     - messages between you and Muse
+permissions.json  - permission switches
